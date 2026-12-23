@@ -1,0 +1,160 @@
+*{
+    background-color: rgb(235, 224, 206);
+}
+h1{
+    text-align: center;
+}
+.illustration{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#illustration1,#illustration2,#illustration3{
+    height: 400px;
+    width: 300px;
+    margin-top: 50px;
+    
+}
+img{
+    height: 200px;
+    width: 300px;
+    border: 2px black solid;
+    
+
+
+
+}
+#footer{
+    height: 200px;
+    background-color:rgb(235, 224, 206);
+    display: flex;
+}
+    
+
+@keyframes move2 {
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(1200px);
+    }
+    
+}
+
+
+
+#circle1{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#circle2{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle7{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle3{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle4{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle5{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle6{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle8{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#circle9{
+    background-color: rgb(192, 177, 162);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    animation: move2 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+button{
+    background-color: black;
+    color: aliceblue;
+}
+#Description a{
+    color: aliceblue;
+    text-decoration: none;
+}
